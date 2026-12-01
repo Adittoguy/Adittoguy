@@ -13,17 +13,14 @@
 
 <p align="left">
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
+<a href="https://www.linkedin.com/in/aditya-sanap-0094a71a0/">
   <img src="https://img.shields.io/badge/LINKEDIN-0B1426?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
 </a>
 <a href="https://github.com/Adittoguy">
   <img src="https://img.shields.io/badge/GITHUB-0B1426?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:adityasanap2001@gmail.com">
   <img src="https://img.shields.io/badge/GMAIL-0B1426?style=for-the-badge&logo=gmail&logoColor=FF4655"/>
-</a>
-<a href="https://instagram.com/YOUR_INSTAGRAM">
-  <img src="https://img.shields.io/badge/INSTAGRAM-0B1426?style=for-the-badge&logo=instagram&logoColor=E879F9"/>
 </a>
 
 </p>
@@ -34,7 +31,6 @@
 
 <img align="right" src="./assets/avatar.png" width="220" alt="Developer Avatar"/>
 
-- 🎓 M.Tech AIOM @ **MIT-WPU**
 - 🧠 Artificial Intelligence & Machine Learning
 - 📐 Mathematical & Numerical Optimization
 - 💻 System Programming & Software Development
