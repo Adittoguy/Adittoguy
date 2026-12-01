@@ -43,19 +43,42 @@
 
 <!-- ================= GITHUB STATS ================= -->
 
+
 ## 📊 Stats
 
 <div align="center">
 
-<img width="49%" src="https://streak-stats.demolab.com?user=Adittoguy&background=080C16&border=5265A8&stroke=5265A8&ring=FF4655&fire=FF4655&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF6584&sideLabels=9CCBFF&dates=8B98B5&border_radius=10"/>
+<!-- Streak Stats -->
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Adittoguy&show_icons=true&bg_color=080C16&title_color=B6A0FF&text_color=E2E8F0&icon_color=38BDF8&border_color=5265A8&border_radius=10&include_all_commits=true"/>
+<img width="49%"
+src="https://streak-stats.demolab.com?user=Adittoguy&background=080C16&border=5265A8&ring=FF4655&fire=FF4655&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF6584&sideLabels=9CCBFF&dates=8B98B5&border_radius=10"/>
 
-<img width="39%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adittoguy&layout=compact&bg_color=080C16&title_color=9CCBFF&text_color=E2E8F0&border_color=5265A8&border_radius=10"/>
+<!-- GitHub Stats -->
 
-<img width="59%" src="https://github-readme-activity-graph.vercel.app/graph?username=Adittoguy&bg_color=080C16&color=B6A0FF&line=FF4655&point=9CCBFF&area=true&area_color=FF4655&hide_border=false&custom_title=Contribution%20Activity&radius=10"/>
+<img width="49%"
+src="./profile-summary-card-output/tokyonight/3-stats.svg"/>
+
+<br/>
+
+<!-- Repository Languages -->
+
+<img width="49%"
+src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg"/>
+
+<!-- Commit Languages -->
+
+<img width="49%"
+src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg"/>
+
+<br/>
+
+<!-- Contribution Activity -->
+
+<img width="99%"
+src="./profile-summary-card-output/tokyonight/0-profile-details.svg"/>
 
 </div>
+
 
 <!-- ================= FOOTER ================= -->
 
